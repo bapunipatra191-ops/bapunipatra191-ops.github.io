@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
 
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset
  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -35,5 +35,34 @@
       <image:loc>https://bapunipatra191-ops.github.io/kalinga5.jpeg</image:loc>
     </image:image>
 
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new1.jpeg</image:loc>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new2.jpeg</image:loc>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new3.jpeg</image:loc>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new4.jpeg</image:loc>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new5.jpeg</image:loc>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new6.jpeg</image:loc>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://bapunipatra191-ops.github.io/new7.jpeg</image:loc>
+    </image:image>
+
   </url>
+
 </urlset>
